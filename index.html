@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    font-family:Arial, Helvetica, sans-serif
+}
+body{
+    min-height:100vh;
+    background:#f7f3ef;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:30px;
+    
+}
+
+.top{
+    position:absolute;
+    top:30px;
+    left:30px;
+    right:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.left-oftop{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:700;
+}
+
+.right-oftop{
+    display:flex;
+    background:#fff;
+    border-radius:30px;
+    overflow:hidden;
+    border:2px solid #222;
+}
+
+.right-oftop span{
+    padding:8px 18px;
+    font-weight:600;
+}
+
+.right-oftop span:first-child{
+    background:#ffd966;
+}
+
+.container{
+    width:1200px;
+    margin-top:80px;
+    display:grid;
+    grid-template-columns:2.2fr 1fr;
+    gap:30px;
+}
+
+.box-1{
+    background:#fff;
+    border:2px solid #222;
+    border-radius:18px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.top-box1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top-box1-left{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.top-box1-left span,
+.shuffle{
+    padding:8px 14px;
+    border:2px solid #222;
+    border-radius:20px;
+    background:#fff;
+    font-weight:600;
+}
+
+.screen-ofbox1{
+    flex:1;
+    background:#ff8bdc;
+    border:2px solid #222;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:14px;
+    text-align:center;
+}
+
+.screen-ofbox1 span{
+    background:#fff;
+    padding:6px 14px;
+    border-radius:20px;
+    border:2px solid #222;
+    font-size:14px;
+}
+
+.screen-ofbox1 h1{
+    font-size:32px;
+    font-weight:800;
+}
+
+.screen-ofbox1 p{
+    font-size:14px;
+}
+
+.buttons1-ofbox1{
+    display:flex;
+    gap:16px;
+}
+
+.buttons1-ofbox1 span{
+    padding:12px 22px;
+    border-radius:25px;
+    border:2px solid #222;
+    font-weight:700;
+}
+
+.buttons1-ofbox1 span:first-child{
+    background:#ffd966;
+}
+
+.buttons2-ofbox1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.buttons2-ofbox1 p{
+    font-weight:600;
+}
+
+.box-2{
+    background:#fff;
+    border:2px solid #222;
+    border-radius:18px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.box-2 h3{
+    font-size:20px;
+    font-weight:800;
+}
+
+.card-ofbox2{
+    border:2px solid #222;
+    border-radius:14px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    overflow:hidden;
+}
+
+.cards-spans{
+    padding:14px;
+}
+
+.cards-spans span{
+    font-size:14px;
+    font-weight:600;
+}
+
+.cards-spans h4{
+    font-size:28px;
+    font-weight:800;
+}
+
+.card-ofbox2:nth-of-type(2){
+    background:#e6f2ff;
+}
+
+.card-ofbox2:nth-of-type(3){
+    background:#4adac6;
+}
+
+.card-ofbox2:nth-of-type(4){
+    background:#f58bb2;
+}
+
+.card-ofbox2:nth-of-type(5){
+    background:#ff9be8;
+}
+
+.divimg-ofcards{
+    width:70px;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+@media screen and (max-width:500px) {
+    .top{
+        display: flex;
+        flex-direction: column;
+        padding: 20px
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .box-1{
+        margin-top: 40px;
+    }
+}
+@media screen and (max-width:800px) {
+    .top{
+        display: flex;
+        flex-direction: column;
+        padding: 20px
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .box-1{
+        margin-top: 40px;
+        width: 400px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="top">
+        <div class="left-oftop">
+            <img src=""><p>Flashcard</p>
+        </div>
+        <div class="right-oftop">
+            <span>Study Mode</span>
+            <span>All Cards</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="box-1">
+            <div class="top-box1">
+                <div class="top-box1-left"><span>All Categories</span>
+                <span>Hide Mastered</span></div>
+                <span class="shuffle">Shuffle</span>
+            </div>
+            <div class="screen-ofbox1">
+                <span>Web Development</span>
+                <h1>What does HTML stand for?</h1>
+                <p>Click to reveal answer</p>
+            </div>
+            <div class="buttons1-ofbox1">
+                <span>I know this</span>
+                <span>Reset Progress</span>
+            </div>
+            <div class="buttons2-ofbox1">
+                <span class="shuffle">Previous</span>
+                <p>Card 1 of 40</p>
+                <span class="shuffle">Next</span>
+            </div>
+        </div>
+        <div class="box-2">
+            <h3>Study Statistics</h3>
+            <div class="card-ofbox2">
+                <div class="cards-spans">
+                <span>Total Cards</span>
+                <h4>40</h4></div>
+                <div class="divimg-ofcards">
+                    <img src="" class="img-ofcards">
+                </div>
+            </div>
+            <div class="card-ofbox2">
+                <div class="cards-spans">
+                <span>Mastered</span>
+                <h4>11</h4></div>
+                <div class="divimg-ofcards">
+                    <img src="" class="img-ofcards">
+                </div>
+            </div>
+            <div class="card-ofbox2">
+                <div class="cards-spans">
+                <span>In Progress</span>
+                <h4>21</h4></div>
+                <div class="divimg-ofcards">
+                    <img src="" class="img-ofcards">
+                </div>
+            </div>
+            <div class="card-ofbox2">
+                <div class="cards-spans">
+                <span>Not Started</span>
+                <h4>8</h4></div>
+                <div class="divimg-ofcards">
+                    <img src="" class="img-ofcards">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
